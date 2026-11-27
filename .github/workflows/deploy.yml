@@ -9,7 +9,7 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       # Ambil source code dari GitHub
@@ -65,7 +65,7 @@ jobs:
           set ftp:prefer-epsv no
           set ftp:ssl-allow yes
           set ssl:verify-certificate no
-          mirror -R --verbose --no-perms \
+          mirror -R --parallel=2 --verbose --no-perms \
             -x '^\.git' \
             -x '(^|/)\.vscode/' \
             -x '(^|/)node_modules/' \
@@ -78,7 +78,8 @@ jobs:
             -x '^public/sampel_pemeriksaan/' \
             -x '^public/Pedoman Pembuatan Publikasi 2023_BAB 4\.pdf$' \
             -x '^public/B-2359 Lampiran 5_publikasi Oktober  2026\.xlsx$' \
-            -x '^resources/js/(actions|routes|wayfinder)/' \
+            -x '^resources/js/' \
+            -x '^resources/css/' \
             -x '__pycache__/' \
             -x '^tests/' \
             -x '^PATIH_.*\.(md|csv)$' \

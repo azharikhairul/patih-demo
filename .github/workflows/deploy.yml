@@ -1,49 +1,90 @@
-name: Deploy via FTP On Push to Master
+name: Deploy Laravel to cPanel
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
-  ftp-deploy:
+  deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     steps:
+      # Ambil source code dari GitHub
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Deploy files over FTP
-        uses: SamKirkland/FTP-Deploy-Actionv4.4.0
+      # Setup PHP
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./
-          git-ftp-args: --insecure
-          server-dir: /
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/.github/**
-            **/.vscode/**
-            **/node_modules/**
-            vendor/**
-            **/.env
-            **/.env.*
-            storage/**
-            public/storage
-            public/storage/**
-            public/hot
-            public/sampel_pemeriksaan/**
-            public/Pedoman Pembuatan Publikasi 2023_BAB 4.pdf
-            public/B-2359 Lampiran 5_publikasi Oktober  2026.xlsx
-            resources/js/actions/**
-            resources/js/routes/**
-            resources/js/wayfinder/**
-            scripts/__pycache__/**
-            tests/**
-            PATIH_*.md
-            PATIH_*.csv
-            PRD-*.md
-            .idea/**
-            README.md
+          php-version: '8.3'
+          extensions: mbstring, bcmath, ctype, curl, fileinfo, intl, pdo_mysql, xml, zip, gd
+          tools: composer:v2
+          coverage: none
+
+      # Install dependency Laravel (dibutuhkan oleh Wayfinder saat build frontend)
+      - name: Install Composer dependencies
+        run: composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+
+      # Setup Node.js jika menggunakan package-lock.json
+      - name: Setup Node.js
+        if: ${{ hashFiles('package-lock.json') != '' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      # Build CSS dan JavaScript jika menggunakan Vite
+      - name: Build frontend
+        if: ${{ hashFiles('package-lock.json') != '' }}
+        run: |
+          npm ci
+          npm run build
+
+      # Install lftp (lebih stabil untuk cPanel: mendukung PASV IPv4, FTPS, dan auto-retry)
+      - name: Install lftp
+        run: sudo apt-get update && sudo apt-get install -y lftp
+
+      # Upload file aplikasi ke root folder FTP cPanel (tanpa vendor & sampel besar)
+      - name: Deploy to cPanel via FTP (lftp)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" <<'EOF'
+          set cmd:fail-exit yes
+          set net:max-retries 3
+          set net:reconnect-interval-base 5
+          set net:timeout 30
+          set ftp:passive-mode yes
+          set ftp:prefer-epsv no
+          set ftp:ssl-allow yes
+          set ssl:verify-certificate no
+          mirror -R --verbose --no-perms \
+            -x '^\.git' \
+            -x '(^|/)\.vscode/' \
+            -x '(^|/)node_modules/' \
+            -x '^vendor/' \
+            -x '(^|/)\.env(\.|$)' \
+            -x '^storage/' \
+            -x '^bootstrap/cache/.*\.php$' \
+            -x '^public/storage(/|$)' \
+            -x '^public/hot$' \
+            -x '^public/sampel_pemeriksaan/' \
+            -x '^public/Pedoman Pembuatan Publikasi 2023_BAB 4\.pdf$' \
+            -x '^public/B-2359 Lampiran 5_publikasi Oktober  2026\.xlsx$' \
+            -x '^resources/js/(actions|routes|wayfinder)/' \
+            -x '__pycache__/' \
+            -x '^tests/' \
+            -x '^PATIH_.*\.(md|csv)$' \
+            -x '^PRD-.*\.md$' \
+            -x '^\.idea/' \
+            -x '^README\.md$' \
+            ./ .
+          bye
+          EOF

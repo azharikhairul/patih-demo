@@ -1,0 +1,77 @@
+================================================================================
+TAHAPAN 5: PEMERIKSAAN DAFTAR TABEL, DAFTAR GAMBAR, & LEMBAR INFOGRAFIS
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:14 WITA
+================================================================================
+
+1. PEMERIKSAAN DAFTAR TABEL (PDF HALAMAN 13–19 / HLM. xi–xvii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | [TEMUAN KRITIS]         | Pada peralihan halaman xiii (PDF 15) ke halaman xiv
+   | Hilangnya Nomor dan     | (PDF 16), terjadi text frame overflow yang mengakibatkan:
+   | Judul Tabel 4.2.7       | Nomor "4.2.7" dan teks judul bahasa Indonesia
+   |                         | ("Jumlah Petugas Keluarga Berencana (KB) dan Pos Pelayanan
+   |                         | Keluarga Berencana Desa (PPKBD) Menurut Kelurahan di Kecamatan
+   |                         | Hulonthalangi, 2025") HILANG / TERPOTONG TOTAL!
+   |                         | Halaman xiv langsung dimulai dengan teks bahasa Inggris:
+   |                         | "Number of Family Planning Officer and Village Family Planning
+   |                         | Service Units by Subdistricts in Hulonthalangi District, 2025... 54".
+   |                         | Akibatnya, Tabel 4.2.7 tidak memiliki nomor dan judul Indonesia di DT!
+2. | Pemenggalan Judul       | a) Judul Tabel 5.1 terbelah antarhalaman: bahasa Indonesia berada di
+   | Antarhalaman yang Buruk |    dasar halaman xiv (PDF 16), sedangkan terjemahan bahasa Inggris
+   |                         |    berada di puncak halaman xv (PDF 17).
+   |                         | b) Judul Tabel 6.2 terbelah antarhalaman: bahasa Indonesia di dasar
+   |                         |    halaman xv (PDF 17), bahasa Inggris di puncak halaman xvi (PDF 18).
+3. | Inkonsistensi Satuan    | Judul Tabel 5.5 pada Daftar Tabel mencantumkan satuan "(pohon)":
+   | Tabel 5.5               | "5.5 Luas Panen Tanaman Hias Menurut Jenis Tanaman di Kecamatan
+   |                         | Hulonthalangi (pohon), 2022–2025", PADAHAL di dalam bab (hlm. 73)
+   |                         | satuan yang dicantumkan adalah luas "(m2)"!
+4. | Typo dan Grammar pada   | a) Tabel 4.2.6: "Number of Pregnant Womwn..." -> Typo "Womwn"
+   | Judul-Judul Tabel di DT |    (seharusnya Women), dan frasa rancu "Do Visit K1, Do Visit K4,
+   |                         |    Less Energy Chronic" (seharusnya Chronic Energy Deficiency).
+   |                         | b) Tabel 4.3.1: "...di Kecamata Hulonthalangi..." -> Typo "Kecamata".
+   |                         | c) Tabel 7.1.1: "...Accomodation Facilities..." -> Kurang huruf 'm'.
+   |                         | d) Tabel 7.2.1: "Number ubdistrics..." -> Typo tanpa huruf 'S'.
+   |                         | e) Jamak "Subdistrics" tanpa huruf 't' kedua pada hampir semua judul.
+
+2. PEMERIKSAAN DAFTAR GAMBAR (PDF HALAMAN 21 / HLM. xix)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | [TEMUAN TATA LETAK]     | Terdapat residu garis titik-titik template (stray leader line)
+   | Residu Header Halaman   | tepat di atas judul halaman:
+   |                         | "Daftar Gambar/List of Figures ........................................................................................."
+   |                         | "DAFTAR GAMBAR/LIST OF FIGURES"
+   |                         | Baris sisa salin-tempel dari Daftar Isi ini harus dihapus.
+2. | [TEMUAN DISKREPANSI]    | Pada Daftar Gambar, item 6.1 tertulis:
+   | Judul Gambar 6.1 Beda   | "6.1 Jumlah Keluarga Pengguna Listrik Menurut Kelurahan di
+   | dengan Isi Aktual       | Kecamatan Hulonthalangi, 2025 ... 83 / Number of families using
+   |                         | electricity by Subdistricts in Hulonthalangi District, 2025".
+   |                         | PADAHAL Gambar 6.1 pada halaman 83 buku sebenarnya berjudul:
+   |                         | "6.1 Banyaknya Kelurahan Menurut Sumber Penerangan Jalan Utama
+   |                         | Desa/Kelurahan di Kecamatan Hulonthalangi, 2025"!
+   |                         | Konten diagram yang disajikan adalah mengenai penerangan jalan
+   |                         | utama (Listrik Pemerintah: 5), BUKAN pengguna listrik keluarga!
+3. | Grammar Bahasa Inggris  | Gambar 1.1: "...According by Subdistricts..." -> Tata bahasa rancu,
+   | Gambar 1.1              | seharusnya "According to Subdistricts" atau "by Subdistricts".
+
+3. PEMERIKSAAN LEMBAR INFOGRAFIS (PDF HALAMAN 27)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | [TEMUAN TYPO KRITIS]    | Terdapat salah ketik yang sangat mencolok pada teks utama infografis:
+   | Typo "Kelularah"        | "Kelularah Tenda memiliki jumlah penduduk terbanyak di
+   |                         | Kecamatan Hulonthalangi"
+   |                         | Kata "Kelularah" jelas merupakan kesalahan ketik fatal dari
+   |                         | kata baku "Kelurahan".
+2. | Validasi Angka          | Infografis mencantumkan angka: "5.961 Orang/People".
+   | Kependudukan Tenda      | Data ini telah divalidasi silang terhadap Tabel 3.1 (hlm. 30):
+   |                         | Penduduk Kelurahan Tenda = 2.913 laki-laki + 3.048 perempuan
+   |                         | = 5.961 jiwa. Angka kependudukan ini konsisten dan valid.
+3. | Judul Bahasa Inggris    | "Population Condition in Hulonthalangi District 2025" -> Sebaiknya
+   |                         | diberi tanda koma sebelum tahun: "...District, 2025".
+4. | Penomoran & Daftar Isi  | Halaman infografis tidak memiliki nomor halaman tercetak dan
+   |                         | tidak dicantumkan di Daftar Isi publikasi.

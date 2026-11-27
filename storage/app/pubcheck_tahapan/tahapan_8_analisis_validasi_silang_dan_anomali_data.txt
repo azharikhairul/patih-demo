@@ -1,0 +1,101 @@
+================================================================================
+TAHAPAN 8: ANALISIS VALIDASI SILANG DATA, KONSISTENSI INTERNAL, & DETEKSI ANOMALI
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:26 WITA
+================================================================================
+
+1. MATRIKS VALIDASI SILANG 1: KONTADIKSI FRONTAL DATA KELAHIRAN (BAB 4)
+--------------------------------------------------------------------------------
+Tahun | Tabel 4.2.3 (Banyak Kelahiran) | Tabel 4.2.5 (Bayi Lahir) | Selisih (Discrepancy)
+--------------------------------------------------------------------------------
+2021  | 51                             | 294                      | Selisih 243 kelahiran (Divergensi 476%)
+2022  | ... (Data Tidak Tersedia)      | 280                      | Tabel 4.2.3 kosong, Tabel 4.2.5 ada angka
+2023  | 282                            | 286                      | Selisih 4 kelahiran
+2024  | 248                            | 249                      | Selisih 1 kelahiran
+2025  | 301                            | 282                      | Selisih 19 kelahiran (Tabel 4.2.3 lebih tinggi)
+--------------------------------------------------------------------------------
+Analisis: Kedua tabel bersumber dari institusi kesehatan yang sama di wilayah
+Kecamatan Hulonthalangi (Dinas Kesehatan Kota Gorontalo / Puskesmas Kecamatan
+Hulonthalangi), namun tidak ada satu pun tahun dari 2021 hingga 2025 yang angkanya
+selaras. Pada tahun 2021 selisihnya mencapai 243 jiwa, yang menandakan terjadinya
+kesalahan integrasi basis data atau kompilasi data yang tidak tervalidasi.
+
+2. MATRIKS VALIDASI SILANG 2: DUPLIKASI KLONING DATA IMUNISASI BALITA (TABEL 4.2.4)
+--------------------------------------------------------------------------------
+Desa/Kelurahan | BCG | DPT I | DPT II | DPT III | Polio I | Polio II | Polio III | Polio IV | Hep B I | Hep B II | Hep B III
+--------------------------------------------------------------------------------
+Tanjung Kramat | 12  | 20    | 28     | 27      | 12      | 20       | 28        | 27       | 20      | 28       | 27
+Pohe           | 25  | 21    | 23     | 19      | 25      | 21       | 23        | 19       | 21      | 23       | 19
+Tenda          | 52  | 49    | 48     | 49      | 52      | 49       | 48        | 49       | 49      | 48       | 49
+Siendeng       | 36  | 36    | 34     | 25      | 36      | 36       | 34        | 25       | 36      | 34       | 25
+Donggala       | 40  | 41    | 44     | 43      | 40      | 41       | 44        | 43       | 41      | 44       | 43
+--------------------------------------------------------------------------------
+Total Kec.     | 165 | 167   | 177    | 163     | 165     | 167      | 177       | 163      | 167     | 177      | 163
+--------------------------------------------------------------------------------
+Analisis:
+1. Kolom Polio I sama persis 100% dengan Kolom BCG.
+2. Kolom Polio II sama persis 100% dengan Kolom DPT I dan Hepatitis B I.
+3. Kolom Polio III sama persis 100% dengan Kolom DPT II dan Hepatitis B II.
+4. Kolom Polio IV sama persis 100% dengan Kolom DPT III dan Hepatitis B III.
+Pola ini membuktikan secara matematis bahwa angka pada kolom Polio dan Hepatitis B
+bukan data empiris hasil imunisasi, melainkan hasil penyalinan (copy-paste) mentah
+dari kolom BCG dan DPT. Kesalahan ini mencoreng integritas data publikasi BPS.
+
+3. MATRIKS VALIDASI SILANG 3: INKONSISTENSI DATA WILAYAH RT (BAB 2)
+--------------------------------------------------------------------------------
+Sumber Dokumen      | Pernyataan / Jumlah RT | Status & Catatan
+--------------------------------------------------------------------------------
+Ulasan Bab 2 (hlm 16)| 38 RT                 | Tertulis "...terdiri dari 5 Kelurahan, 18 RW dan 38 RT."
+Tabel 2.1.1 (hlm 18)| 39 RT                 | Rincian: Tanjung Kramat (4), Pohe (8), Tenda (10),
+                    |                        | Siendeng (10), Donggala (7). Total: 39 RT.
+Gambar 2.1 (hlm 17) | 39 RT                 | Diagram batang menunjukkan nilai 4, 8, 10, 10, 7 = 39 RT.
+--------------------------------------------------------------------------------
+Analisis: Terjadi ketidaksesuaian sebesar 1 RT antara teks narasi ulasan (38 RT)
+dengan tabel data dan grafik visual (39 RT). Penulis naskah lupa memperbarui narasi
+saat tabel diperbarui.
+
+4. MATRIKS VALIDASI SILANG 4: DISKREPANSI DAFTAR GAMBAR VS ISI BAB 6
+--------------------------------------------------------------------------------
+Komponen         | Judul & Muatan Data
+--------------------------------------------------------------------------------
+Daftar Gambar    | "6.1 Jumlah Keluarga Pengguna Listrik Menurut Kelurahan di Kecamatan
+(hlm. xix)       | Hulonthalangi, 2025 ... 83"
+--------------------------------------------------------------------------------
+Gambar 6.1 Aktual| "6.1 Banyaknya Kelurahan Menurut Sumber Penerangan Jalan Utama Desa/
+(hlm. 83)        | Kelurahan di Kecamatan Hulonthalangi, 2025"
+                 | Diagram: Listrik Pemerintah = 5,00; Non-Pemerintah = 0,00; Non Listrik = 0,00.
+--------------------------------------------------------------------------------
+Analisis: Terjadi diskrepansi judul dan substansi data 100%. Daftar Gambar merujuk
+pada data keluarga pengguna listrik (yang tidak ada diagramnya di bab), sedangkan
+diagram aktual menyajikan penerangan jalan utama kelurahan.
+
+5. MATRIKS VALIDASI SILANG 5: INKONSISTENSI SUMBER DATA TABEL VS GAMBAR
+--------------------------------------------------------------------------------
+Subjek Data | Sumber pada Gambar Visual           | Sumber pada Tabel Statistik
+--------------------------------------------------------------------------------
+Kesehatan   | Gbr 4.1: "Kementerian Kesehatan    | Tabel 4.2.1: "Dinas Kesehatan Kota
+(Bab 4)     | Kota Gorontalo" (Fiktif)            | Gorontalo"
+Komunikasi  | Gbr 7.1: "Kantor Camat             | Tabel 7.2.2: "Badan Pusat Statistik,
+(Bab 7)     | Hulonthalangi"                     | Pendataan Potensi Desa (Podes)"
+Perdagangan | Gbr 8.1: "Kantor Camat             | Tabel 8.3: "Badan Pusat Statistik,
+(Bab 8)     | Hulonthalangi"                     | Pendataan Potensi Desa (Podes)"
+--------------------------------------------------------------------------------
+Analisis: Pada Bab 7 dan Bab 8, grafik visual mengambil atribusi sumber dari Kantor Camat,
+padahal tabel statistik yang mendasarinya secara eksplisit bersumber dari Pendataan Podes BPS.
+Pada Gambar 4.1 terjadi pencantuman struktur instansi fiktif ("Kementerian Kesehatan Kota").
+
+6. MATRIKS VALIDASI SILANG 6: ANOMALI DATA SOSIAL DAN ENERGI
+--------------------------------------------------------------------------------
+Tabel / Indikator | Temuan Anomali & Evaluasi Logika
+--------------------------------------------------------------------------------
+Tabel 4.3.3       | Seluruh baris bencana alam berisi "...". Bertentangan dengan
+(Bencana Alam)    | Tabel 4.3.2 yang mencatat banjir di 5 kelurahan dan longsor di 2 kelurahan.
+--------------------------------------------------------------------------------
+Tabel 6.2         | Elpiji 5,5 kg dicatat digunakan sebagian besar keluarga di 5 kelurahan,
+(Bahan Bakar)     | sedangkan Elpiji 3 kg bersubsidi dicatat "–" (0 kelurahan). Bertolak
+                  | belakang dengan pola konsumsi energi riil masyarakat menengah ke bawah.
+--------------------------------------------------------------------------------
+Tabel 3.2         | Kelompok umur 70–75 tumpang tindih dengan kelompok umur 75+.
+(Kelompok Umur)   | Melanggar standar interval BPS (harus 70–74 dan 75+).

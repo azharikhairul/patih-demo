@@ -1,0 +1,108 @@
+================================================================================
+TAHAPAN 7: PEMERIKSAAN MENDALAM BAB 5 S.D. BAB 8 & DAFTAR PUSTAKA
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:22 WITA
+================================================================================
+
+1. [TEMUAN STRUKTUR KRITIS] KEKACAUAN PENOMORAN PADA HALAMAN PEMBATAS BAB
+--------------------------------------------------------------------------------
+Halaman pembatas bab (divider pages) mengalami kesalahan penomoran bab yang masif:
+1.1. PDF Halaman 89  : Pembatas Bab 5 tertulis "5. Pertanian/Agriculture".
+1.2. PDF Halaman 103 : Pembatas Bab Energi tertulis "05 / 5. Energi/Energy"!
+     Bab Energi MENGULANG NOMOR BAB 5, bukannya Bab 6!
+1.3. PDF Halaman 113 : Pembatas Bab Pariwisata tertulis "6. Pariwisata, Transportasi,
+     dan Komunikasi / Tourism, Transportation, and Communication"!
+     Tertulis angka "6", padahal ini adalah Bab 7!
+1.4. PDF Halaman 123 : Pembatas Bab Perbankan tertulis "7. Perbankan, Koperasi,
+     dan Perdagangan / Banking, Cooperative, and Trade"!
+     Tertulis angka "7", padahal ini adalah Bab 8!
+Kondisi ini bertentangan secara frontal dengan Daftar Isi (hlm. ix) dan penomoran
+tabel di dalam masing-masing bab (tabel Energi berkode 6.x, Pariwisata berkode 7.x,
+dan Perbankan berkode 8.x).
+
+2. PEMERIKSAAN BAB 5: PERTANIAN (PDF HALAMAN 89–102 / HLM. 63–76)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Ulasan Mengabaikan Data | Ulasan Bab 5 (hlm. 67 / PDF 93) hanya membahas produksi buah
+   | Sayuran Utama           | tahunan (mangga, pepaya, pisang). Ulasan SAMA SEKALI TIDAK
+   |                         | MENYEBUT komoditas sayuran (Cabai Rawit) yang mencatat luas
+   |                         | panen 2 ha dan produksi 36 kuintal di tahun 2025 (Tabel 5.1 & 5.2).
+2. | Typo Bahasa Inggris     | Pada Ulasan (hlm. 67) tertulis: "...papaya 10 qiuntals..."
+   |                         | Kata "qiuntals" salah ketik, seharusnya "quintals".
+3. | Inkonsistensi Satuan    | - Tabel 5.5: Di Daftar Tabel bersatuan "(pohon)", di dalam bab
+   | Tanaman Hias            |   (hlm. 73) bersatuan "(m2)".
+   |                         | - Tabel 5.6: Judul bahasa Indonesia di dalam bab tidak mencantumkan
+   |                         |   satuan sama sekali, padahal di Daftar Tabel bersatuan "(pohon)".
+4. | Typo Judul Bahasa       | - Tabel 5.1: "...in Hulonthalangi SubSubdistricts..." (double 'Sub').
+   | Inggris                 | - Tabel 5.6: "...by Kind of Plant n Hulonthalangi..." (kurang huruf 'i').
+5. | Residu Template Catatan | Pada SEMUA TABEL Bab 5 (Tabel 5.1 s.d. 5.7), baris catatan hanya
+   |                         | berisi titik-titik ("Catatan/Note: ...") tanpa informasi nyata.
+6. | Deret Tahun Kosong      | Seluruh sel pada kolom tahun 2022 di Tabel 5.1 s.d. 5.7 berisi "...".
+
+3. PEMERIKSAAN BAB 6: ENERGI (PDF HALAMAN 103–112 / HLM. 77–86)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Sumbu Desimal Diskret   | Pada diagram batang Gambar 6.1 (hlm. 83 / PDF 109), angka batang
+   | Gambar 6.1              | dan sumbu vertikal dicetak menggunakan 2 desimal: "5,00", "0,00".
+   |                         | Karena data merupakan cacah kelurahan (bilangan bulat), penyajian
+   |                         | desimal tidak tepat dan harus diganti bilangan bulat (5, 0).
+2. | Judul Terpotong         | Judul bahasa Inggris Tabel 6.1 (hlm. 84 / PDF 110) terpotong:
+   | Tabel 6.1               | "...in Hulonthalangi District, 2023–" (angka tahun 2025 terpotong).
+3. | [TEMUAN ANOMALI DATA]   | Tabel 6.2 (hlm. 85 / PDF 111): Tercatat bahwa di seluruh kelurahan (5),
+   | Anomali Gas Elpiji 5,5kg| bahan bakar memasak sebagian besar keluarga adalah Elpiji 5,5 kg,
+   | vs Elpiji 3kg           | sedangkan Elpiji 3 kg (gas melon bersubsidi) tercatat "–" (nol).
+   |                         | Secara empiris di Kota Gorontalo, pengguna terbesar rumah tangga
+   |                         | adalah Elpiji 3 kg bersubsidi, bukan Bright Gas 5,5 kg nonsubsidi.
+   |                         | Ini indikasi kuat salah entri/tertukar kode pada Podes.
+4. | Running Title Terbalik  | Running title pada halaman genap (hlm. 80, 82, 84) meletakkan teks
+   |                         | bahasa Inggris di atas dan bahasa Indonesia di bawah, terbalik.
+
+4. PEMERIKSAAN BAB 7: PARIWISATA & TRANSPORTASI (PDF HALAMAN 113–122 / HLM. 87–96)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN SALIN-TEMPEL    | Pada Penjelasan Teknis poin 2 (hlm. 89 / PDF 115) tertulis kalimat:
+   | ABSURD] "seSuwawak"     | "...termasuk jalan terbuat dari kayu/papan yang biasanya
+   |                         | digunakan di daerah rawa, termasuk jalan seSuwawak, jalan di
+   |                         | hutan, dan sejenisnya)."
+   |                         | Kata "jalan seSuwawak" adalah artifak replace serampangan dari
+   |                         | kata "jalan setapak" di wilayah Kabupaten Bone Bolango (Suwawa)
+   |                         | yang terbawa salin-tempel ke publikasi Kota Gorontalo!
+2. | Ulasan Tidak Lengkap    | Ulasan Bab 7 (hlm. 91) hanya memuat 2 kalimat tentang jalan darat.
+   |                         | Sama sekali tidak mengulas sarana pariwisata (hotel/penginapan)
+   |                         | dan sarana komunikasi/pos/ekspedisi.
+3. | Inkonsistensi Sumber    | Gambar 7.1 (hlm. 92) bersumber dari Kantor Camat Hulonthalangi,
+   | Gambar 7.1 vs Tabel     | sedangkan Tabel 7.2.2 bersumber dari BPS (Pendataan Podes).
+4. | Sumbu Pecahan Desimal   | Sumbu Y Gambar 7.1 mencantumkan interval pecahan desimal (0,2; 0,4;
+   |                         | 0,6; 0,8; 1,2) untuk data jumlah kelurahan (diskret).
+5. | Typo Judul Tabel        | Tabel 7.1.1 tertulis "Accomodation" (kurang huruf 'm'), dan Tabel 7.2.1
+   |                         | tertulis "Number ubdistrics" (tanpa huruf 'S' di awal).
+
+5. PEMERIKSAAN BAB 8: PERBANKAN, KOPERASI, & PERDAGANGAN (PDF 123–134 / HLM. 97–108)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Sumbu Y Gambar 8.1      | Pada Gambar 8.1 (hlm. 104 / PDF 130), label sumbu Y mengalami
+   | Angka Dobel Cacat       | pencetakan dobel/rusak: "0, 1, 1, 2, 2, 3, 3, 4, 4, 5"!
+   |                         | Angka 1, 2, 3, dan 4 tercetak berulang secara bertumpuk.
+2. | Inkonsistensi Sumber    | Gambar 8.1 bersumber dari Kantor Camat Hulonthalangi, sedangkan
+   | Gambar 8.1 vs Tabel 8.3 | Tabel 8.3 bersumber dari Pendataan Potensi Desa (Podes) BPS.
+
+6. PEMERIKSAAN DAFTAR PUSTAKA (PDF HALAMAN 135 / HLM. 109)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN DUPLIKASI]      | Terdapat entri pustaka yang TERCETAK DUA KALI SECARA IDENTIK:
+   | Entri Podes Terulang    | Baris 4: "Direktorat Statistik Ketahanan Sosial. 2021. Buku 3:
+   |                         | Konsep dan Definisi Podes 2021. Jakarta: Badan Pusat Statistik."
+   |                         | Baris 8: "Direktorat Statistik Ketahanan Sosial. 2021. Buku 3:
+   |                         | Konsep dan Definisi Podes 2021. Jakarta: Badan Pusat Statistik."
+   |                         | Salah satu entri harus dihapus.
+2. | Typo Spasi Tahun        | Pada baris 5 tertulis: "...Direktorat Statistik Industri. 2023.Buku
+   |                         | Pedoman Kegiatan Survei..." Kurang spasi antara titik dan kata "Buku".
+3. | Format Sitasi Kepka BPS | Baris ke-9 mencantumkan Keputusan Kepala BPS Nomor 649 Tahun 2023
+   |                         | tanpa menyebutkan kota penerbit dan instansi ("Jakarta: BPS").

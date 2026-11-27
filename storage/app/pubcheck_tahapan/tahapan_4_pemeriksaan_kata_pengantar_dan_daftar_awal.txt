@@ -1,0 +1,98 @@
+================================================================================
+TAHAPAN 4: PEMERIKSAAN KATA PENGANTAR, PREFACE, DAFTAR ISI, PENJELASAN UMUM, & SINGKATAN
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:11 WITA
+================================================================================
+
+1. PEMERIKSAAN KATA PENGANTAR (PDF HALAMAN 9 / HLM. vii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | Ruang Lingkup Narasi    | Pada paragraf ke-2 tertulis: "...serta perkembangan kondisi
+   |                         | sosial-geografi dan perekonomian di Kota Gorontalo."
+   |                         | Terdapat dua kelemahan:
+   |                         | a) Istilah "sosial-geografi" tidak lazim dan rancu; istilah baku
+   |                         |    yang biasa digunakan adalah "sosial-demografi" atau
+   |                         |    "sosial dan perekonomian".
+   |                         | b) Menyebut "di Kota Gorontalo", padahal publikasi ini spesifik
+   |                         |    membahas Kecamatan Hulonthalangi. Seharusnya: "di Kecamatan
+   |                         |    Hulonthalangi".
+2. | Huruf Kapital Nama      | Tertulis: "...disajikan dalam Bahasa Indonesia dan Bahasa Inggris."
+   | Bahasa                  | Sesuai kaidah PUEBI/EYD, nama bahasa tidak ditulis dengan huruf
+   |                         | kapital kecuali di awal kalimat ("bahasa Indonesia dan bahasa Inggris").
+3. | Kesalahan Kata Baku     | Pada paragraf ke-3 tertulis: "...kami sampaikan penghargaan dan
+   |                         | terimakasih." Kata "terimakasih" tidak baku menurut KBBI dan EYD;
+   |                         | bentuk baku wajib dipisah menjadi dua kata: "terima kasih".
+4. | Titimangsa Penandatangan| Tertulis: "Gorontalo,  September 2026" -> Terdapat spasi ganda
+   |                         | (double space) setelah tanda koma tempat penandatanganan.
+5. | Format Nama Pimpinan    | Nama pejabat penanda tangan "Sri Dewi Monoarfa" telah dicetak tebal
+   |                         | (Bold) dan disertai tanda tangan digital. Sudah memenuhi standar.
+
+2. PEMERIKSAAN PREFACE (PDF HALAMAN 10 / HLM. viii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | [TEMUAN TANDA BACA]     | Pada akhir kalimat paragraf pertama: "...carried out by
+   | Tanda Titik Hilang      | BPS-Statistics Gorontalo Municipality" SAMA SEKALI TIDAK
+   |                         | MEMILIKI TANDA TITIK (missing period). Kalimat terhenti tanpa
+   |                         | tanda baca penutup.
+2. | Kapitalisasi Judul      | Pada paragraf 1 tertulis: "Hulonthalangi District In Figures 2026..."
+   |                         | Huruf 'I' pada kata depan 'In' ditulis kapital ("In Figures"),
+   |                         | padahal di paragraf kedua dan standar BPS ditulis huruf kecil:
+   |                         | "Hulonthalangi District in Figures 2026".
+3. | Ruang Lingkup Wilayah   | Paragraf ke-2 tertulis: "...and economic characteristics of
+   |                         | Gorontalo Municipality." Seharusnya merujuk ke tingkat kecamatan:
+   |                         | "...of Hulonthalangi District".
+4. | Nomenklatur Jabatan     | Tertulis: "Head of BPS-Statistics Gorontalo Municipality".
+   |                         | Sesuai Pedoman BPS 2023 (Tabel 3 hlm. 15), bentuk baku bahasa
+   |                         | Inggris adalah: "Head of BPS-Statistics of Gorontalo Municipality"
+   |                         | (kurang kata 'of').
+5. | Titimangsa Preface      | Tertulis: "Gorontalo,  September 2026" (terdapat spasi ganda).
+
+3. PEMERIKSAAN DAFTAR ISI (PDF HALAMAN 11 / HLM. ix)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | Kesalahan Tata Bahasa   | Baris ke-13 tertulis: "Daftar Singkatan/List of Abbreviation".
+   | Singular/Plural         | Kata "Abbreviation" seharusnya berbentuk jamak:
+   |                         | "List of Abbreviations" (seperti halnya Tables dan Figures).
+2. | Ketiadaan Entri         | Lembar Infografis yang berada di halaman PDF 27 sama sekali
+   | Infografis              | TIDAK DICANTUMKAN dalam Daftar Isi. Pengguna tidak mendapat
+   |                         | navigasi keberadaan lembar infografis tersebut.
+3. | Ketidaksesuaian Rujukan | Daftar Isi mencantumkan Bab 1 Geografi dan Iklim merujuk ke
+   | Halaman Bab 1           | halaman "3", padahal teks isi Bab 1 baru dimulai pada halaman "5".
+   |                         | Halaman 1 s.d. 4 tidak ada nomor tercetaknya.
+
+4. PEMERIKSAAN PENJELASAN UMUM / EXPLANATORY NOTES (PDF HALAMAN 23 / HLM. xxi)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | Kesalahan Ejaan Baku    | Pada bagian 1 (TANDA-TANDA/SYMBOLS) tertulis:
+   |                         | "Tanda decimal/Decimal point"
+   |                         | Kata "decimal" pada teks bahasa Indonesia adalah bentuk serapan
+   |                         | yang belum baku, seharusnya ditulis dengan ejaan baku: "Tanda desimal".
+2. | Kesalahan Lambang       | Pada bagian 2 (SATUAN/UNITS) tertulis:
+   | Satuan Internasional    | "KWh .................................. : 1.000 Watt hour"
+   |                         | "MWh .................................. : 1.000 KWh"
+   |                         | Berdasarkan Sistem Satuan Internasional (SI) dan Pedoman BPS,
+   |                         | lambang kilowatt-hour wajib ditulis dengan huruf 'k' kecil:
+   |                         | "kWh" dan "MWh : 1.000 kWh", BUKAN huruf kapital "KWh".
+
+5. PEMERIKSAAN DAFTAR SINGKATAN / LIST OF ABBREVIATIONS (PDF HALAMAN 25 / HLM. xxiii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Evaluasi Kesesuaian
+--------------------------------------------------------------------------------
+1. | Typo Judul Utama        | Judul halaman tertulis: "DAFTAR SINGKATAN/LIST OF ABBREVIATION".
+   |                         | Kata "ABBREVIATION" kurang huruf 's', seharusnya:
+   |                         | "LIST OF ABBREVIATIONS".
+2. | Kata Nonbaku SIUP       | Pada kepanjangan SIUP tertulis: "Surat Ijin Usaha Perdagangan".
+   |                         | Kata "Ijin" tidak baku menurut KBBI; bentuk baku resmi adalah "Izin"
+   |                         | ("Surat Izin Usaha Perdagangan").
+3. | Typo Bahasa Inggris GFK | Pada kepanjangan GFK tertulis: "...Regency/Muncipality Pharmacy..."
+   |                         | Kata "Muncipality" salah ketik (kurang huruf 'i'), bentuk yang
+   |                         | benar adalah: "Municipality".
+4. | Spasi Sebelum Tanda     | Pada singkatan TPS tertulis: "...Tempat Pembuangan Sampah Sementara /landfill".
+   | Garis Miring            | Terdapat spasi sebelum tanda garis miring (" /landfill"), seharusnya
+   |                         | ditulis rapat: "...Tempat Pembuangan Sampah Sementara/landfill".

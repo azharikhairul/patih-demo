@@ -1,0 +1,115 @@
+================================================================================
+TAHAPAN 6: PEMERIKSAAN MENDALAM BAB 1 S.D. BAB 4 (GEOGRAFI, PEMERINTAHAN, PENDUDUK, SOSIAL)
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:18 WITA
+================================================================================
+
+1. PEMERIKSAAN BAB 1: GEOGRAFI DAN IKLIM (PDF HALAMAN 29–38 / HLM. 3–12)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Penomoran Halaman       | Teks isi pertama Bab 1 (Penjelasan Teknis pada PDF 31)
+   |                         | langsung diberi nomor halaman "5". Nomor halaman 1 s.d. 4
+   |                         | tidak tercetak. Padahal di Daftar Isi dirujuk ke halaman 3.
+2. | Penjelasan Teknis       | Poin 3 tertulis "peraturan perundangundangan" dan poin 4
+   | (hlm. 5 / PDF 31)       | tertulis "peraturan perundang undangan". Keduanya salah ketik;
+   |                         | bentuk baku sesuai EYD adalah "peraturan perundang-undangan".
+3. | Ulasan Bab 1            | a) "Kecamatan Hulonthalangi memiliki batas-batas :" -> terdapat
+   | (hlm. 6 / PDF 32)       |    spasi sebelum titik dua.
+   |                         | b) Batas Selatan disebut berbatasan dengan "Kabupaten Gorontalo".
+   |                         |    Secara faktual kewilayahan Kota Gorontalo, bagian selatan
+   |                         |    Kecamatan Hulonthalangi (Tanjung Kramat dan Pohe) berhadapan
+   |                         |    langsung dengan Teluk Tomini (perairan laut).
+4. | Typo Nama Kelurahan     | Pada Tabel 1.1.1, Tabel 1.1.2, dan Tabel 1.1.3, nama Kelurahan
+   | Berulang                | Siendeng ditulis salah dengan huruf kapital kedua: "**SIendeng**".
+5. | Tabel 1.1.1             | a) Rincian luas dan persentase untuk 5 kelurahan semuanya berisi
+   | (hlm. 8 / PDF 34)       |    tanda data tidak tersedia ("..."), hanya total kecamatan (14,33 km²)
+   |                         |    yang terisi. Padahal catatan tabel menyatakan rincian luas
+   |                         |    menggunakan proporsi poin 2.
+   |                         | b) Posisi Catatan dan Sumber diletakkan DI ATAS JUDUL TABEL,
+   |                         |    menyalahi standar BPS 2023 yang mewajibkan di bawah tabel.
+6. | Tabel 1.1.2             | a) Kolom (2) "Ibukota Kecamatan" hanya terisi kata "Tenda" pada
+   | (hlm. 9 / PDF 35)       |    baris pertama (Tanjung Kramat), sedangkan baris Pohe s.d. Donggala
+   |                         |    dibiarkan kosong melompong (tidak di-merge).
+   |                         | b) Catatan dan sumber diletakkan di atas judul tabel.
+
+2. PEMERIKSAAN BAB 2: PEMERINTAHAN (PDF HALAMAN 39–48 / HLM. 13–22)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN DATA KRITIS]    | KONTRADIKSI JUMLAH RUKUN TETANGGA (RT):
+   | Kontradiksi RT          | - Ulasan Bab 2 (hlm. 16): "...terdiri dari 5 Kelurahan, 18 RW
+   | Ulasan vs Tabel/Gambar  |   dan 38 RT." (Hulonthalangi District... 18 RW and 38 RT).
+   |                         | - Tabel 2.1.1 (hlm. 18): Rincian RT adalah Tanjung Kramat (4),
+   |                         |   Pohe (8), Tenda (10), Siendeng (10), Donggala (7).
+   |                         |   Total baris kecamatan tertulis: 39 RT! (4+8+10+10+7 = 39).
+   |                         | - Gambar 2.1 (hlm. 17): Diagram batang juga menunjukkan total 39 RT!
+   |                         | Narasi ulasan menyatakan 38 RT, sedangkan tabel & gambar 39 RT!
+2. | [TEMUAN COPY-PASTE]     | Sumber Tabel 2.1.1 (hlm. 18) tertulis:
+   | Salah Nama Kecamatan    | "Sumber/Source: Kantor Camat Hulonthalangi/District Office of
+   | pada Sumber             | Kota Barat"! Terjemahan bahasa Inggris mencantumkan kecamatan lain
+   |                         | ("Kota Barat"), jelas merupakan sisa salin-tempel yang fatal.
+3. | Tata Letak Subbab       | Pada halaman 19 (PDF 45), Judul Tabel 2.2.1 muncul terlebih dahulu
+   | Terbalik (hlm. 19)      | di bagian atas halaman, baru kemudian diikuti oleh teks judul
+   |                         | Subbab "2.2 SUMBER DAYA MANUSIA / HUMAN RESOURCES". Urutan terbalik.
+4. | Typo Kepala Kolom       | Kepala kolom (1) Tabel 2.2.1 dan 2.2.2 tertulis "Governemental
+   | Tabel 2.2.1 & 2.2.2     | Institution" (salah ketik kelebihan huruf 'e').
+5. | Istilah Golongan PNS    | Judul Tabel 2.2.3 menggunakan kata "...by Hierarchy and Sex...",
+   | Tabel 2.2.3             | istilah baku BPS untuk golongan kepangkatan PNS adalah "Rank".
+
+3. PEMERIKSAAN BAB 3: PENDUDUK (PDF HALAMAN 49–58 / HLM. 23–32)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN ANOMALI UMUR]   | INTERVAL KELOMPOK UMUR TUMPANG TINDIH (OVERLAPPING):
+   | Tabel 3.2 (hlm. 32)     | Pada kolom kelompok umur Tabel 3.2 tercetak:
+   |                         | "65–69", diikuti baris "**70–75**", lalu diikuti baris "**75+**"!
+   |                         | Rentang 70–75 menyebabkan penduduk berusia 75 tahun masuk dalam
+   |                         | dua kategori sekaligus! Standar interval 5 tahunan BPS yang benar
+   |                         | adalah "70–74", lalu dilanjutkan "75+".
+2. | Penjelasan Teknis SP    | Poin 1 (hlm. 25) masih mencatat Sensus Penduduk dilaksanakan
+   | Belum Terbarui          | 6 kali (hanya sampai 2010) dan proyeksi berbasis SP2010, padahal
+   |                         | SP2020 telah tuntas diselenggarakan di seluruh Indonesia.
+3. | Tanda Koma Berlebih     | Ulasan hlm. 28: "...di Kecamatan Hulonthalangi, adalah sebanyak..."
+   | dan Bentuk Jamak        | Tanda koma setelah nama kecamatan tidak diperlukan. Frasa bahasa
+   |                         | Inggris tertulis "Tenda Subdistricts" (jamak), harusnya tunggal.
+4. | Inkonsistensi Nama      | Gambar 3.1 & Tabel 3.2 menulis "Dinas Kependudukan dan Catatan Sipil",
+   | Instansi Sumber         | sedangkan Tabel 3.1 menulis "Dinas Kependudukan dan Pencatatan Sipil".
+5. | Tata Letak Sumber       | Sumber Tabel 3.1 diletakkan di atas kepala tabel lanjutan halaman 31.
+
+4. PEMERIKSAAN BAB 4: SOSIAL & KESEJAHTERAAN (PDF HALAMAN 59–88 / HLM. 33–62)
+--------------------------------------------------------------------------------
+No | Aspek & Lokasi          | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN DATA KRITIS]    | REKAYASA/SALIN-TEMPEL IDENTIK PADA IMUNISASI BALITA:
+   | Duplikasi Identik Data  | Pada Tabel 4.2.4 (hlm. 49–51 / PDF 75–77):
+   | Imunisasi Tabel 4.2.4   | Seluruh angka pada kolom Polio I s.d. IV dan Hepatitis B I s.d. III
+   |                         | IDENTIK PERSIS dengan angka pada kolom BCG dan DPT:
+   |                         | - Polio I = BCG (12, 25, 52, 36, 40 | Total 165)
+   |                         | - Polio II = DPT I = Hepatitis B I (20, 21, 49, 36, 41 | Total 167)
+   |                         | - Polio III = DPT II = Hepatitis B II (28, 23, 48, 34, 44 | Total 177)
+   |                         | - Polio IV = DPT III = Hepatitis B III (27, 19, 49, 25, 43 | Total 163)
+   |                         | Data imunisasi Polio dan Hep B terbukti merupakan hasil salin-tempel
+   |                         | mentah (kloning) dari data BCG dan DPT, bukan data riil lapangan!
+2. | [TEMUAN DATA KRITIS]    | KONTADIKSI FRONTAL DATA KELAHIRAN:
+   | Kelahiran Tabel 4.2.3   | Tabel 4.2.3 (hlm. 48) vs Tabel 4.2.5 (hlm. 52):
+   | vs Tabel 4.2.5          | - Thn 2021: Tabel 4.2.3 = 51 kelahiran vs Tabel 4.2.5 = 294 bayi lahir!
+   |                         | - Thn 2022: Tabel 4.2.3 = ... (kosong) vs Tabel 4.2.5 = 280 bayi lahir!
+   |                         | - Thn 2023: Tabel 4.2.3 = 282 vs Tabel 4.2.5 = 286 (beda 4)!
+   |                         | - Thn 2024: Tabel 4.2.3 = 248 vs Tabel 4.2.5 = 249 (beda 1)!
+   |                         | - Thn 2025: Tabel 4.2.3 = 301 vs Tabel 4.2.5 = 282 (beda 19)!
+   |                         | Seluruh deret waktu kelahiran dari sumber yang sama saling bertentangan!
+3. | Sel Kosong Tanpa Tanda  | Pada Tabel 4.2.7 (hlm. 54 / PDF 80), sel rincian Petugas KB untuk
+   | pada Tabel 4.2.7        | Kelurahan Pohe, Tenda, Siendeng, dan Donggala kosong melompong tanpa
+   |                         | angka maupun tanda strip ("–"). Hanya Tanjung Kramat yang terisi angka 2.
+4. | Tabel Kosong Melompong  | Tabel 4.3.3 (hlm. 60 / PDF 86): Seluruh baris jenis bencana alam hanya
+   | Tabel 4.3.3             | berisi titik-titik ("...") dan Catatan berisi ("..."). Padahal di
+   |                         | Tabel 4.3.2 tercatat ada kejadian banjir, longsor, dan gempa bumi.
+5. | Sumber Fiktif Gambar 4.1| Gambar 4.1 (hlm. 40 / PDF 66) mencantumkan:
+   |                         | "Sumber: Kementerian Kesehatan Kota Gorontalo / Ministry of Health
+   |                         | of Gorontalo Municipality". Tidak ada struktur "Kementerian" di
+   |                         | tingkat kota; instansi yang benar adalah Dinas Kesehatan Kota Gorontalo.
+6. | Ulasan Sangat Minim     | Ulasan Bab 4 (hlm. 39) hanya terdiri dari 1 paragraf pendek tentang
+   |                         | sekolah, sama sekali mengabaikan kesehatan, KB, agama, dan bencana alam.

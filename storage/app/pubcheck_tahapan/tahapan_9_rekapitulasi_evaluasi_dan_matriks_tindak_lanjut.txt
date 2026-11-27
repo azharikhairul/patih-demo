@@ -1,0 +1,101 @@
+================================================================================
+TAHAPAN 9: REKAPITULASI EVALUASI, KLASIFIKASI TEMUAN, & MATRIKS TINDAK LANJUT
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:30 WITA
+================================================================================
+
+1. REKAPITULASI KUANTITATIF TEMUAN
+Dari hasil pemeriksaan komprehensif terhadap 138 halaman publikasi Kecamatan
+Hulonthalangi Dalam Angka 2026, teridentifikasi sebanyak 41 butir temuan yang
+dikelompokkan ke dalam tiga tingkat signifikansi (severity level):
+
+--------------------------------------------------------------------------------
+Tingkat Signifikansi | Jumlah Temuan | Dampak terhadap Publikasi
+--------------------------------------------------------------------------------
+1. Kritis (Critical) | 9 Temuan      | Cacat fatal integritas data, sisa template liar,
+                     |               | kontradiksi frontal, dan hilangnya anatomi publikasi.
+2. Mayor (Major)     | 14 Temuan     | Kesalahan tata letak signifikan, anomali klasifikasi,
+                     |               | tabel kosong, kerusakan grafik, dan pelanggaran pedoman.
+3. Minor (Minor)     | 18 Temuan     | Kesalahan ejaan kata baku (EYD), tata bahasa Inggris,
+                     |               | lambang satuan SI, spasi ganda, dan inkonsistensi minor.
+--------------------------------------------------------------------------------
+Total Keseluruhan    | 41 Temuan     | Wajib dilakukan perbaikan sebelum rilis publik.
+--------------------------------------------------------------------------------
+
+2. DAFTAR 9 TEMUAN TINGKAT KRITIS (CRITICAL DEFECTS)
+--------------------------------------------------------------------------------
+No | Kode   | Deskripsi Singkat Temuan Kritis
+--------------------------------------------------------------------------------
+1. | CRT-01 | Teks sisa template tersembunyi "A" dan "XXXXX Dalam Angka 2022"
+   |        | terdeteksi pada Kover Depan (PDF 1) dan Kover Belakang (PDF 138).
+2. | CRT-02 | Kekacauan penomoran halaman pembatas bab: Bab Energi tertulis
+   |        | "05 / 5. Energi", Bab Pariwisata tertulis "6. Pariwisata...", dan Bab
+   |        | Perbankan tertulis "7. Perbankan...". Seluruhnya salah nomor bab.
+3. | CRT-03 | Text frame overflow pada Daftar Tabel (hlm. xiv / PDF 16): Nomor "4.2.7"
+   |        | dan judul bahasa Indonesia Tabel 4.2.7 hilang total terpotong bingkai.
+4. | CRT-04 | Diskrepansi fatal judul Gambar 6.1 di Daftar Gambar (Pengguna Listrik)
+   |        | vs judul & isi aktual Gambar 6.1 di dalam bab (Penerangan Jalan Utama).
+5. | CRT-05 | Duplikasi identik/kloning data imunisasi Balita Tabel 4.2.4: Kolom Polio
+   |        | I–IV dan Hep B I–III sama persis per desa dengan BCG dan DPT I–III.
+6. | CRT-06 | Kontradiksi frontal data deret waktu kelahiran antara Tabel 4.2.3 dan
+   |        | Tabel 4.2.5 (terjadi selisih hingga 243 kelahiran pada tahun 2021).
+7. | CRT-07 | Kontradiksi jumlah RT antara Ulasan Bab 2 (38 RT) dengan Tabel 2.1.1
+   |        | dan Gambar 2.1 (39 RT).
+8. | CRT-08 | Typo fatal "Kelularah Tenda" pada teks utama Lembar Infografis (PDF 27).
+9. | CRT-09 | Salin-tempel liar dari publikasi lain: Sumber Tabel 2.1.1 mencatut
+   |        | "District Office of Kota Barat" dan istilah absurd "jalan seSuwawak"
+   |        | pada Penjelasan Teknis Bab 7 (PDF 115).
+
+3. DAFTAR 14 TEMUAN TINGKAT MAYOR (MAJOR DEFECTS)
+--------------------------------------------------------------------------------
+No | Kode   | Deskripsi Singkat Temuan Mayor
+--------------------------------------------------------------------------------
+1. | MAJ-01 | Judul Kover Depan dan Halaman Judul Utama memuat kata nonstandar "TAHUN":
+   |        | "KECAMATAN HULONTHALANGI DALAM ANGKA TAHUN 2026".
+2. | MAJ-02 | Sisa garis pembatas/titik template (stray leader line) melayang di atas
+   |        | judul halaman Daftar Gambar (PDF 21 / hlm. xix).
+3. | MAJ-03 | Sumbu Y Gambar 8.1 (hlm. 104) mencetak angka ganda rusak: 0, 1, 1, 2, 2, 3, 3, 4, 4, 5.
+4. | MAJ-04 | Tabel 4.3.3 (hlm. 60) tentang korban bencana alam kosong melompong (hanya "...").
+5. | MAJ-05 | Tabel 4.2.7 (hlm. 54) kolom Petugas KB kosong tanpa tanda strip pada 4 kelurahan.
+6. | MAJ-06 | Tabel 3.2 (hlm. 32) memiliki kelompok umur tumpang tindih: 70–75 dan 75+.
+7. | MAJ-07 | Tabel 6.2 (hlm. 85) mencatat anomali Elpiji 5,5 kg (5 kelurahan) vs Elpiji 3 kg (0 kelurahan).
+8. | MAJ-08 | Gambar 4.1 mencantumkan sumber fiktif "Kementerian Kesehatan Kota Gorontalo".
+9. | MAJ-09 | Daftar Pustaka (hlm. 109) memuat duplikasi identik entri Podes 2021 sebanyak dua kali.
+10.| MAJ-10 | Ulasan Pertanian (Bab 5) mengabaikan komoditas sayuran cabai rawit (36 kuintal).
+11.| MAJ-11 | Inkonsistensi satuan Tanaman Hias Tabel 5.5 di Daftar Tabel (pohon) vs bab (m2).
+12.| MAJ-12 | Typo nama kelurahan berulang dengan kapitalisasi salah: "SIendeng" di Bab 1.
+13.| MAJ-13 | Tata letak terbalik: Judul Tabel 2.2.1 mendahului judul Subbab 2.2 di halaman 19.
+14.| MAJ-14 | Paragraf pertama Preface (PDF 10) tidak memiliki tanda titik penutup kalimat.
+
+4. MATRIKS TINDAK LANJUT DAN REKOMENDASI AKSI PERBAIKAN
+--------------------------------------------------------------------------------
+Bidang / Komponen    | Aksi Korektif yang Direkomendasikan
+--------------------------------------------------------------------------------
+Layout & Desain      | 1. Buka file master InDesign, periksa Master Pages dan Layer Teks,
+                     |    lalu hapus permanen layer sisa template ("A" dan "XXXXX Dalam Angka 2022").
+                     | 2. Perbaiki penomoran pembatas bab: jadikan Bab 6 Energi, Bab 7 Pariwisata,
+                     |    dan Bab 8 Perbankan.
+                     | 3. Perlebar text frame Daftar Tabel pada halaman xiii/xiv agar nomor
+                     |    dan judul Indonesia Tabel 4.2.7 tidak terpotong.
+                     | 4. Hapus stray leader line di atas judul Daftar Gambar.
+                     | 5. Perbaiki skala sumbu Y Gambar 8.1 dan hilangkan pecahan desimal
+                     |    pada data diskret Gambar 6.1 dan Gambar 7.1.
+--------------------------------------------------------------------------------
+Data & Statistik     | 1. Lakukan konfirmasi segera ke Puskesmas Hulonthalangi untuk
+                     |    memperoleh angka riil imunisasi Polio dan Hepatitis B (Tabel 4.2.4).
+                     | 2. Sinkronkan angka kelahiran antara Tabel 4.2.3 dan Tabel 4.2.5.
+                     | 3. Ubah jumlah RT pada narasi Ulasan Bab 2 dari 38 RT menjadi 39 RT.
+                     | 4. Perbaiki kelompok umur Tabel 3.2 menjadi "70–74" dan "75+".
+                     | 5. Verifikasi isian bahan bakar gas pada Tabel 6.2 ke data mentah Podes.
+                     | 6. Isi angka rincian luas kelurahan di Tabel 1.1.1 atau berikan catatan
+                     |    metodologis yang memadai.
+--------------------------------------------------------------------------------
+Bahasa & Redaksi     | 1. Hapus kata "TAHUN" pada judul kover dan halaman judul utama.
+                     | 2. Koreksi typo "Kelularah" menjadi "Kelurahan" pada infografis.
+                     | 3. Ganti kata "seSuwawak" menjadi "jalan setapak" pada Penjelasan Teknis Bab 7.
+                     | 4. Ganti "District Office of Kota Barat" menjadi "Hulonthalangi" di Tabel 2.1.1.
+                     | 5. Perbaiki seluruh ejaan kata nonbaku: aktivitas, kementerian, terima kasih,
+                     |    izin, desimal, serta lambang satuan kWh.
+                     | 6. Tambahkan tanda titik pada akhir paragraf 1 Preface dan benahi grammar.

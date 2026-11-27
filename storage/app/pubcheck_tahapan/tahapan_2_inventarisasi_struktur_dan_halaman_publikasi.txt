@@ -1,0 +1,108 @@
+================================================================================
+TAHAPAN 2: INVENTARISASI STRUKTUR FISIK, PEMETAAN HALAMAN, & ANATOMI PUBLIKASI
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Ukuran Berkas    : 6.464.344 bytes (6,46 MB)
+Metadata PDF     : Creator: Adobe InDesign 21.2 (Windows), Producer: Adobe PDF Library 18.0
+Tanggal Pembuatan: 2026-09-16 13:42:26 WITA
+Jumlah Halaman   : 138 Halaman PDF
+================================================================================
+
+1. PEMETAAN LENGKAP HALAMAN PDF TERHADAP HALAMAN BUKU
+Publikasi terdiri dari 138 halaman PDF yang terbagi ke dalam 3 segmen utama:
+
+A. BAGIAN AWAL / PRELIMINARY PAGES (PDF 1 s.d. PDF 28):
+--------------------------------------------------------------------------------
+PDF Halaman | Nomor Buku | Konten / Bagian Dokumen
+--------------------------------------------------------------------------------
+PDF 1       | -          | Kover Depan (Front Cover)
+PDF 2       | -          | Halaman Verso Kover Depan (Kosong / URL watermarked)
+PDF 3       | i          | Halaman Judul Utama (Half Title Page)
+PDF 4       | ii         | Halaman Katalog Dalam Terbitan & Hak Cipta
+PDF 5       | iii        | Halaman Tim Penyusun (Compilers)
+PDF 6       | iv         | Halaman Kosong (Verso Tim Penyusun)
+PDF 7       | v          | Halaman Kontributor Data (Data Contributors)
+PDF 8       | vi         | Halaman Kosong (Verso Kontributor Data)
+PDF 9       | vii        | Kata Pengantar (Kepala BPS Kota Gorontalo)
+PDF 10      | viii       | Preface (English Version)
+PDF 11      | ix         | Daftar Isi / Table of Contents
+PDF 12      | x          | Halaman Kosong (Verso Daftar Isi)
+PDF 13      | xi         | Daftar Tabel / List of Tables (Bagian 1)
+PDF 14      | xii        | Daftar Tabel / List of Tables (Bagian 2)
+PDF 15      | xiii       | Daftar Tabel / List of Tables (Bagian 3)
+PDF 16      | xiv        | Daftar Tabel / List of Tables (Bagian 4)
+PDF 17      | xv         | Daftar Tabel / List of Tables (Bagian 5)
+PDF 18      | xvi        | Daftar Tabel / List of Tables (Bagian 6)
+PDF 19      | xvii       | Daftar Tabel / List of Tables (Bagian 7)
+PDF 20      | xviii      | Halaman Kosong (Verso Daftar Tabel)
+PDF 21      | xix        | Daftar Gambar / List of Figures
+PDF 22      | xx         | Halaman Kosong (Verso Daftar Gambar)
+PDF 23      | xxi        | Penjelasan Umum / Explanatory Notes
+PDF 24      | xxii       | Halaman Kosong (Verso Penjelasan Umum)
+PDF 25      | xxiii      | Daftar Singkatan / List of Abbreviations
+PDF 26      | xxiv       | Halaman Kosong (Verso Daftar Singkatan)
+PDF 27      | [xxv / 1]  | Infografis Kependudukan (Tanpa Nomor Halaman Tercetak)
+PDF 28      | [xxvi / 2] | Halaman Kosong (Verso Infografis)
+--------------------------------------------------------------------------------
+
+B. BAGIAN ISI / BATANG TUBUH BUKU (PDF 29 s.d. PDF 134):
+--------------------------------------------------------------------------------
+PDF Halaman | Nomor Buku | Konten / Bagian Dokumen
+--------------------------------------------------------------------------------
+PDF 29      | [3]        | Pembatas Bab 1: Geografi dan Iklim
+PDF 30      | [4]        | Halaman Kosong (Verso Pembatas Bab 1)
+PDF 31–38   | 5–12       | Bab 1: Penjelasan Teknis (hlm 5), Ulasan (hlm 6), Gambar 1.1 (hlm 7), Tabel 1.1.1–1.1.4 (hlm 8–11), Hlm 12 kosong
+PDF 39      | [13]       | Pembatas Bab 2: Pemerintahan
+PDF 40      | [14]       | Halaman Kosong (Verso Pembatas Bab 2)
+PDF 41–48   | 15–22      | Bab 2: Penjelasan Teknis (hlm 15), Ulasan (hlm 16), Gambar 2.1 (hlm 17), Tabel 2.1.1–2.2.3 (hlm 18–21), Hlm 22 kosong
+PDF 49      | [23]       | Pembatas Bab 3: Penduduk
+PDF 50      | [24]       | Halaman Kosong (Verso Pembatas Bab 3)
+PDF 51–58   | 25–32      | Bab 3: Penjelasan Teknis (hlm 25–27), Ulasan (hlm 28), Gambar 3.1 (hlm 29), Tabel 3.1–3.2 (hlm 30–32)
+PDF 59      | [33]       | Pembatas Bab 4: Sosial dan Kesejahteraan Rakyat
+PDF 60      | [34]       | Halaman Kosong (Verso Pembatas Bab 4)
+PDF 61–88   | 35–62      | Bab 4: Penjelasan Teknis (hlm 35–38), Ulasan (hlm 39), Gambar 4.1 (hlm 40), Tabel 4.1.1–4.3.4 (hlm 41–61), Hlm 62 kosong
+PDF 89      | [63]       | Pembatas Bab 5: Pertanian (Tercetak '5. Pertanian/Agriculture')
+PDF 90      | [64]       | Halaman Kosong (Verso Pembatas Bab 5)
+PDF 91–102  | 65–76      | Bab 5: Penjelasan Teknis (hlm 65–66), Ulasan (hlm 67), Gambar 5.1 (hlm 68), Tabel 5.1–5.7 (hlm 69–75), Hlm 76 kosong
+PDF 103     | [77]       | Pembatas Bab Energi (Tercetak Anomali '05 / 5. Energi/Energy')
+PDF 104     | [78]       | Halaman Kosong (Verso Pembatas Bab Energi)
+PDF 105–112 | 79–86      | Bab 6: Penjelasan Teknis (hlm 79–81), Ulasan (hlm 82), Gambar 6.1 (hlm 83), Tabel 6.1–6.2 (hlm 84–85), Hlm 86 kosong
+PDF 113     | [87]       | Pembatas Bab Pariwisata (Tercetak Anomali '6. Pariwisata, Transportasi, dan Komunikasi')
+PDF 114     | [88]       | Halaman Kosong (Verso Pembatas Bab Pariwisata)
+PDF 115–122 | 89–96      | Bab 7: Penjelasan Teknis (hlm 89–90), Ulasan (hlm 91), Gambar 7.1 (hlm 92), Tabel 7.1.1–7.2.2 (hlm 93–95), Hlm 96 kosong
+PDF 123     | [97]       | Pembatas Bab Perbankan (Tercetak Anomali '7. Perbankan, Koperasi, dan Perdagangan')
+PDF 124     | [98]       | Halaman Kosong (Verso Pembatas Bab Perbankan)
+PDF 125–134 | 99–108     | Bab 8: Penjelasan Teknis (hlm 99–102), Ulasan (hlm 103), Gambar 8.1 (hlm 104), Tabel 8.1–8.3 (hlm 105–107), Hlm 108 kosong
+--------------------------------------------------------------------------------
+
+C. BAGIAN PENUTUP / BACK MATTER (PDF 135 s.d. PDF 138):
+--------------------------------------------------------------------------------
+PDF Halaman | Nomor Buku | Konten / Bagian Dokumen
+--------------------------------------------------------------------------------
+PDF 135     | 109        | Daftar Pustaka / Bibliography
+PDF 136     | [110]      | Halaman Kosong
+PDF 137     | [111]      | Halaman Kosong
+PDF 138     | -          | Kover Belakang (Back Cover)
+--------------------------------------------------------------------------------
+
+2. INVENTARISASI HALAMAN KOSONG (BLANK PAGES)
+Terdapat 25 halaman kosong (atau hanya memuat watermark URL web BPS) tanpa isi konten:
+Daftar halaman PDF kosong: 2, 6, 12, 20, 22, 24, 26, 28, 30, 38, 40, 48, 50, 60, 88, 90, 102, 104, 112, 114, 122, 124, 134, 136, 137.
+Catatan: Penempatan halaman kosong tersebut sebagian besar berfungsi sebagai penyesuaian halaman ganjil (recto) untuk pembatas bab, namun terdapat 2 halaman kosong berturut-turut di akhir dokumen sebelum kover (PDF 136 & 137).
+
+3. DISKREPANSI PENOMORAN HALAMAN DAN STRUKTUR UTAMA
+3.1. Ketidaksesuaian Jumlah Halaman pada Halaman Katalog:
+     - Halaman Katalog (PDF 4) mencatat: "Jumlah Halaman/Number of Pages: xxvi+109 hal/pages".
+     - Halaman romawi terakhir yang memiliki nomor halaman tercetak adalah halaman xxiii (PDF 25, Daftar Singkatan).
+     - Halaman PDF 27 (Infografis) tidak mencantumkan nomor halaman sama sekali.
+3.2. Ketidaksesuaian Rujukan Bab 1 pada Daftar Isi:
+     - Daftar Isi (PDF 11) merujuk Bab 1 ke halaman "3".
+     - Halaman PDF 29 adalah halaman pembatas Bab 1 (tanpa nomor).
+     - Isi teks Bab 1 baru dimulai pada halaman PDF 31 yang diberi nomor halaman "5".
+     - Halaman 1, 2, 3, dan 4 tidak pernah dicetak dalam dokumen!
+3.3. Kerancuan Penomoran Pembatas Bab:
+     - Bab 5: Pembatas tertulis "5. Pertanian/Agriculture" (PDF 89).
+     - Bab 6 Energi: Pembatas tertulis "05 / 5. Energi/Energy" (PDF 103) -> MENGULANG NOMOR BAB 5!
+     - Bab 7 Pariwisata: Pembatas tertulis "6. Pariwisata..." (PDF 113) -> TERTULIS BAB 6!
+     - Bab 8 Perbankan: Pembatas tertulis "7. Perbankan..." (PDF 123) -> TERTULIS BAB 7!
+     - Padahal di Daftar Isi dan penomoran tabel di dalam bab sudah tertulis Bab 6, Bab 7, dan Bab 8!

@@ -1,0 +1,55 @@
+================================================================================
+TAHAPAN 1: INVENTARISASI PEDOMAN STANDAR BPS 2023 & MATRIKS RUBRIK PEMERIKSAAN
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:05 WITA
+================================================================================
+
+1. DASAR DAN LANDASAN PEMERIKSAAN
+Pemeriksaan dilakukan dengan mengacu secara ketat pada dokumen pedoman resmi BPS dan preseden pemeriksaan publikasi sejenis:
+1.1. Pedoman Pembuatan Publikasi BPS Edisi 2023 (Buku Lengkap 133+ halaman)
+1.2. Pedoman Standar BPS 2023 Ringkas (Pedoman_Standar_BPS_2023_Ringkas.pdf)
+1.3. Standar Penomoran Publikasi BPS (Nomor Katalog, Nomor Publikasi, ISBN/ISSN)
+1.4. Kaidah Bahasa Baku: PUEBI / Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V), Kamus Besar Bahasa Indonesia (KBBI), dan Standar Terminologi Bahasa Inggris BPS
+1.5. Kumpulan Catatan Pemeriksaan Publikasi Kecamatan Dalam Angka 2026 (Bone Raya, Tilongkabila, Bonepantai, Bulango, Suwawa, Kwandang, Patilanggio, dll.) serta dokumen "Catatan Pemeriksaan Publikasi.txt".
+
+2. DIMENSI DAN RUANG LINGKUP PEMERIKSAAN
+Pemeriksaan mencakup 5 (lima) dimensi utama:
+
+A. DIMENSI PERWAJAHAN DAN TATA LETAK (LAYOUT & DESIGN)
+   - Kover depan, punggung buku, dan kover belakang (kesesuaian elemen grafis, warna, logo BPS, logo sensus/agenda nasional, barcode, alamat penerbit).
+   - Deteksi elemen tersembunyi / layer sampah template InDesign (seperti teks sisa template "A", "XXXXX Dalam Angka 2022/2023").
+   - Keseragaman margin (mirror margin untuk buku cetak), alinyemen, penempatan running title ganjil-genap, penomoran halaman (romawi pada preliminaries, arab pada tubuh buku).
+   - Penempatan judul tabel, kepala kolom, garis pembatas horizontal tabel (standar 3 garis: atas kepala tabel, bawah kepala tabel, dan bawah penutup tabel), catatan, dan sumber.
+   - Posisi catatan dan sumber wajib berada DI BAWAH BADAN TABEL, bukan di atasnya.
+   - Tata letak grafik/diagram: judul, legenda, skala sumbu yang proporsional, dan penempatan sumber di bawah grafik.
+
+B. DIMENSI STRUKTUR DAN KELENGKAPAN ANATOMI PUBLIKASI
+   - Halaman Judul Utama (kesesuaian dengan kover depan, volume, nomor katalog, logo BPS).
+   - Halaman Katalog Dalam Terbitan / Hak Cipta (judul, anak judul, nomor publikasi BPS format 5-digit satker + tahun + nomor urut, ukuran buku 14,8 cm x 21 cm, jumlah halaman 'xxvi + 109 halaman/pages', pernyataan hak cipta dwibahasa).
+   - Halaman Tim Penyusun (kesesuaian singular/plural jabatan dalam bahasa Inggris, penulisan gelar).
+   - Halaman Kontributor Data (kelengkapan seluruh instansi penyedia data sektoral yang dikutip dalam tabel).
+   - Kata Pengantar dan Preface (titimangsa di ibukota kabupaten/kota, jabatan dan nama pimpinan dicetak tebal, konsistensi terjemahan bahasa Inggris).
+   - Daftar Isi, Daftar Tabel, dan Daftar Gambar (akurasi penomoran bab, nomor urut tabel/gambar, kesesuaian judul, sinkronisasi halaman rujuk).
+   - Penjelasan Umum dan Daftar Singkatan (kelengkapan simbol standar BPS: ..., –, 0, r, s, e; penulisan satuan baku: kWh, ha, ton, dll.).
+   - Halaman Pembatas Bab (penomoran bab, kesesuaian urutan bab).
+   - Halaman Isi (Penjelasan Teknis, Ulasan Deskriptif, Infografis/Grafik, Tabel-tabel Statistik).
+   - Daftar Pustaka (standar sitasi BPS menurut jenis acuan, konsistensi alfabetis).
+
+C. DIMENSI KONSISTENSI DAN AKURASI DATA STATISTIK
+   - Validasi internal tabel: kesesuaian penjumlahan baris dan kolom (vertikal vs horizontal).
+   - Validasi silang antartabel: konsistensi angka pada tabel yang menyajikan data turunan dari sumber yang sama (misal: jumlah penduduk menurut desa vs kelompok umur; data kelahiran pada fasilitas kesehatan vs tenaga penolong persalinan; jumlah fasilitas pada tabel fasilitas vs tabel desa berfasilitas).
+   - Validasi tabel vs teks ulasan: sinkronisasi angka, persentase, dan tren yang diulas dalam narasi terhadap angka pada tabel dan grafik.
+   - Deteksi duplikasi data salin-tempel (copy-paste artifact) pada rincian data (misal: data imunisasi, angka kelahiran, fasilitas perdagangan).
+   - Verifikasi kelogisan data (keberadaan angka anomali, sel kosong tanpa notasi standar, pecahan desimal pada data diskret).
+
+D. DIMENSI BAHASA DAN DWIBAHASA (BILINGUAL INTEGRITY)
+   - Kesesuaian kaidah PUEBI/EYD: pemakaian huruf kapital, penulisan kata baku (aktivitas bukan aktifitas, kementerian bukan kementrian, terima kasih bukan terimakasih, perundang-undangan bukan perundangundangan, izin bukan ijin, di mana bukan dimana, di antaranya bukan diantaranya).
+   - Akurasi terjemahan bahasa Inggris: istilah teknis statistik BPS (misal: Census of Population, Civil Registration Service, Health Facilities, Gross Enrolment Ratio, Harvested Area, Age Groups, Rank/Hierarchy).
+   - Konsistensi gramatika bahasa Inggris (singular vs plural, preposisi, tanda baca, huruf miring untuk istilah asing yang disandingkan).
+   - Pencegahan terjemahan literal mesin / template yang tertinggal (misal: "seSuwawak", "less energy chronic", "do visit K1", "qiuntals", dll.).
+
+E. DIMENSI INTEGRITAS PENERBITAN DAN KELENGKAPAN METADATA
+   - Standardisasi nama instansi penerbit: "Badan Pusat Statistik Kota Gorontalo" dan "BPS-Statistics of Gorontalo Municipality".
+   - Kepastian bahwa seluruh tabel memiliki keterangan waktu (referensi tahun pencatatan yang jelas) dan sumber yang valid serta dapat dipertanggungjawabkan.

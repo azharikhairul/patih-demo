@@ -1,0 +1,131 @@
+================================================================================
+TAHAPAN 3: PEMERIKSAAN KOVER, HALAMAN JUDUL, KATALOG, TIM PENYUSUN, & KONTRIBUTOR
+Publikasi Target : Kecamatan Hulonthalangi Dalam Angka 2026
+File Dokumen     : pedoman/kecamatan-hulonthalangi-dalam-angka-2026.pdf
+Agen Pemeriksa   : AI Assistant (Antigravity Agent)
+Tanggal & Waktu  : 2026-10-13 21:08 WITA
+================================================================================
+
+1. PEMERIKSAAN KOVER DEPAN (FRONT COVER - PDF HALAMAN 1)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN KRITIS]         | Ditemukan teks sisa template tersembunyi (hidden text
+   | Sisa Template InDesign  | layer) pada halaman kover depan: huruf "A" dan
+   |                         | "XXXXX Dalam Angka 2022". Teks residu ini tertinggal
+   |                         | akibat kelalaian pembersihan master page template.
+   |                         | Harus dibersihkan/dihapus sebelum publikasi dirilis.
+2. | Judul Utama Kover       | Tertulis: "KECAMATAN HULONTHALANGI DALAM ANGKA TAHUN 2026".
+   |                         | Sesuai Pedoman Pembuatan Publikasi BPS 2023 (hlm. 58-61),
+   |                         | penulisan judul baku publikasi kewilayahan BPS adalah:
+   |                         | "KECAMATAN HULONTHALANGI DALAM ANGKA 2026".
+   |                         | Pencantuman kata "TAHUN" tidak baku dan harus dihilangkan.
+3. | Judul Bahasa Inggris    | Tertulis: "HULONTHALANGI DISTRICT IN FIGURES 2026"
+   |                         | dan "Volume 15, 2026". Sudah sesuai kaidah penulisan.
+4. | Nama Satker Penerbit    | Tertulis: "BADAN PUSAT STATISTIK KOTA GORONTALO /
+   |                         | BPS-STATISTICS GORONTALO MUNICIPALITY".
+   |                         | Berdasarkan Pedoman BPS 2023 (Tabel 3 hlm. 15), penulisan
+   |                         | baku bahasa Inggris BPS Kota adalah:
+   |                         | "BPS-Statistics of Gorontalo Municipality" (kurang kata 'of').
+5. | Konsistensi Label       | Pada pojok kanan atas kover depan tertulis "Katalog/Catalog:
+   | Nomor Katalog & ISSN    | 1102001.7571022" dan "ISSN 2598-6821" (tanpa titik dua).
+   |                         | Sesuai contoh Pedoman BPS 2023 (Bab IV Gambar 29), label
+   |                         | resmi menggunakan "Katalog/Catalogue:" dan "ISSN:". Penggunaan
+   |                         | ejaan "Catalog" tidak boleh diwajibkan sebagai pengganti
+   |                         | "Catalogue". Seragamkan label menjadi "Katalog/Catalogue:"
+   |                         | dan cantumkan titik dua pada "ISSN:".
+
+2. PEMERIKSAAN HALAMAN JUDUL UTAMA (HALF TITLE - PDF HALAMAN 3 / HLM. i)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Kesesuaian Judul Buku   | Tertulis: "KECAMATAN HULONTHALANGI DALAM ANGKA TAHUN 2026 /
+   |                         | HULONTHALANGI DISTRICT IN FIGURES 2026 / Volume 15, 2026".
+   |                         | Mengulang ketidakbakuan kata "TAHUN" seperti pada kover.
+   |                         | Seharusnya: "KECAMATAN HULONTHALANGI DALAM ANGKA 2026".
+2. | Penomoran Halaman       | Nomor halaman romawi "i" terdeteksi pada layer teks,
+   |                         | namun tidak tercetak secara visual di bagian bawah halaman.
+
+3. PEMERIKSAAN HALAMAN KATALOG & HAK CIPTA (PDF HALAMAN 4 / HLM. ii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Tata Letak Judul Buku   | Tertulis:
+   |                         | "KECAMATAN HULONTHALANGI DALAM ANGKA"
+   |                         | "Hulonthalangi District in Figures"
+   |                         | "2026"
+   |                         | Tahun terbit "2026" ditempatkan melayang pada baris
+   |                         | tersendiri di bawah judul bahasa Inggris. Sesuai standar,
+   |                         | sebaiknya disatukan: "Kecamatan Hulonthalangi Dalam Angka 2026 /
+   |                         | Hulonthalangi District in Figures 2026".
+2. | Format Jumlah Halaman   | Tertulis: "Jumlah Halaman/Number of Pages: xxvi+109 hal/pages".
+   |                         | Terdapat 3 kesalahan:
+   |                         | a) Singkatan "hal" tidak baku, menurut Pedoman BPS 2023
+   |                         |    (hlm. 79, Gambar 29) harus ditulis utuh "halaman/pages".
+   |                         | b) Tanda tambah tidak berjarak spasi, seharusnya "xxvi + 109".
+   |                         | c) Romawi tercetak terakhir adalah xxiii (PDF 25), sehingga
+   |                         |    klaim xxvi halaman perlu diselaraskan dengan penomoran.
+3. | Nama Penerbit Hak Cipta | Tertulis: "Penerbit/Publisher: ©BPS Kota Gorontalo /
+   |                         | BPS-Statistics Gorontalo Municipality".
+   |                         | Menurut Pedoman BPS 2023 (hlm. 78-79, Gambar 29), nama
+   |                         | penerbit TIDAK BOLEH DISINGKAT "BPS", melainkan wajib ditulis
+   |                         | utuh: "©Badan Pusat Statistik Kota Gorontalo".
+4. | Ilustrasi Kover         | Tertulis: "Aktifitas Masyarakat Kota Gorontalo (Foto oleh
+   |                         | Abd. Rahman Wantu)". Kata "Aktifitas" tidak baku menurut KBBI
+   |                         | dan PUEBI; bentuk baku yang benar adalah "Aktivitas" (huruf 'v').
+5. | Klausul Hak Cipta       | Teks bahasa Inggris: "...without permission from BPS-Statistics..."
+   | Bahasa Inggris          | Kata "tertulis" pada teks bahasa Indonesia ("tanpa izin tertulis")
+   |                         | belum diterjemahkan. Seharusnya: "without written permission from...".
+
+4. PEMERIKSAAN HALAMAN TIM PENYUSUN (PDF HALAMAN 5 / HLM. iii)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Penulisan Gelar         | "Sri Dewi Monoarfa, S.E., M.SI" -> penulisan gelar magister
+   |                         | sains tidak baku ("M.SI" huruf 'I' kapital), seharusnya "M.Si.".
+   |                         | "Abd. Rahman Wantu, SE. M.AP" -> tanda titik tidak baku,
+   |                         | seharusnya "S.E., M.A.P.".
+   |                         | "Daradinanti Aulia Revanadilla, S.Tr.Stat." memiliki titik ganda
+   |                         | di akhir, tidak konsisten dengan "Ni Ketut ... S.Tr.Stat".
+2. | Bentuk Singular/Plural  | a) "Penanggung Jawab/Persons in Charge" -> Hanya terdiri dari
+   | Jabatan Bahasa Inggris  |    1 orang, seharusnya bentuk tunggal: "Person in Charge".
+   |                         | b) "Penyunting/Editors" -> Hanya terdiri dari 1 orang,
+   |                         |    seharusnya bentuk tunggal: "Editor".
+   |                         | c) "Pengolah Data dan Penulis Naskah/Data Processor and
+   |                         |    Writers" -> Terdiri dari 2 orang, kata "Processor"
+   |                         |    seharusnya jamak: "Data Processors and Writers".
+3. | Penomoran Halaman       | Nomor halaman romawi "iii" tidak tercetak secara visual.
+
+5. PEMERIKSAAN HALAMAN KONTRIBUTOR DATA (PDF HALAMAN 7 / HLM. v)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | Kesalahan Ejaan Poin 2  | Tertulis "Kantor Kementrian Agama Kota Gorontalo".
+   |                         | Kata "Kementrian" tidak baku, bentuk baku adalah "Kementerian".
+   |                         | Terjemahan bahasa Inggris tertulis "Gorontalo Municipality
+   |                         | Ministry of Religion Office", nomenklatur resmi bahasa Inggris
+   |                         | Kementerian Agama adalah "Ministry of Religious Affairs".
+2. | Wilayah pada Poin 7     | Poin 7 tidak mencantumkan wilayah "Kota Gorontalo" baik pada
+   |                         | bahasa Indonesia maupun bahasa Inggris, tidak konsisten dengan
+   |                         | poin 2, 3, 4, 5, dan 6 yang mencantumkan nama kota secara jelas.
+3. | Kelengkapan Instansi    | Beberapa instansi sumber tabel belum masuk daftar kontributor:
+   | Kontributor Data        | - Badan Informasi Geospasial (BIG) (sumber Tabel 1.1.1).
+   |                         | - Kementerian Pendidikan Dasar dan Menengah (sumber Tabel 4.1.1–4.1.4).
+   |                         | - Bagian Tata Pemerintahan Setda Kota Gorontalo (catatan Tabel 1.1.1).
+
+6. PEMERIKSAAN KOVER BELAKANG (BACK COVER - PDF HALAMAN 138)
+--------------------------------------------------------------------------------
+No | Unsur Pemeriksaan       | Temuan & Kesesuaian Standar BPS 2023
+--------------------------------------------------------------------------------
+1. | [TEMUAN KRITIS]         | Ditemukan teks sisa template tersembunyi (hidden text
+   | Sisa Template InDesign  | layer) pada kover belakang: huruf "A" dan
+   |                         | "XXXXX Dalam Angka 2022". Harus dihapus.
+2. | Slogan Resmi BPS        | Tertulis: "DATA MENCERDASKAN BANGSA / Enlighten The Nation".
+   |                         | Berdasarkan Pedoman BPS 2023 (hlm. 72, Gambar 24), slogan
+   |                         | resmi BPS dalam bahasa Inggris adalah:
+   |                         | "Enlightening the Nation" (menggunakan bentuk participle '-ing'
+   |                         | dan huruf kecil pada kata 'the').
+3. | Kelengkapan Dwibahasa   | Nama penerbit, alamat kantor, kontak, dan email di pojok kiri
+   | Kontak Penerbit         | bawah kover belakang disajikan satu bahasa (Indonesia saja).
+   |                         | Untuk publikasi dwibahasa, sebaiknya disajikan dwibahasa
+   |                         | sesuai format Pedoman BPS 2023 (hlm. 73, Gambar 25).

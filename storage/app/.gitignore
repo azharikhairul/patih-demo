@@ -1,0 +1,8 @@
+*
+!private/
+!public/
+!rules/
+!rules/**
+!pubcheck_tahapan/
+!pubcheck_tahapan/**
+!.gitignore

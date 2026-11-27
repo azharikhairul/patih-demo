@@ -1,62 +1,26 @@
-name: Deploy Laravel to cPanel
+name: Deploy via FTP On Push to Master
 
 on:
   push:
     branches:
       - main
-  workflow_dispatch:
 
 jobs:
-  deploy:
+  ftp-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-
     steps:
-      # Ambil source code dari GitHub
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Setup PHP
-      - name: Setup PHP
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: '8.3'
-          extensions: mbstring, bcmath, ctype, curl, fileinfo, intl, pdo_mysql, xml, zip, gd
-          tools: composer:v2
-          coverage: none
-
-      # Install dependency Laravel (dibutuhkan oleh Wayfinder saat build frontend)
-      - name: Install Composer dependencies
-        run: composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
-
-      # Setup Node.js jika menggunakan package-lock.json
-      - name: Setup Node.js
-        if: ${{ hashFiles('package-lock.json') != '' }}
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: npm
-
-      # Build CSS dan JavaScript jika menggunakan Vite
-      - name: Build frontend
-        if: ${{ hashFiles('package-lock.json') != '' }}
-        run: |
-          npm ci
-          npm run build
-
-      # Upload file aplikasi ke folder domain (tanpa vendor & sampel besar agar FTP tidak timeout/ECONNRESET)
-      - name: Deploy to cPanel via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+      - name: Deploy files over FTP
+        uses: SamKirkland/FTP-Deploy-Actionv4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-
           local-dir: ./
-          server-dir: patih-demo.aliapps.my.id/
-          timeout: 300000
-          security: loose
-
+          git-ftp-args: --insecure
+          server-dir: /
           exclude: |
             **/.git*
             **/.git*/**

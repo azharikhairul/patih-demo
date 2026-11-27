@@ -1,14 +1,15 @@
-
 name: Deploy Laravel to cPanel
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       # Ambil source code dari GitHub
@@ -24,7 +25,7 @@ jobs:
           tools: composer:v2
           coverage: none
 
-      # Install dependency Laravel
+      # Install dependency Laravel (dibutuhkan oleh Wayfinder saat build frontend)
       - name: Install Composer dependencies
         run: composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
 
@@ -43,7 +44,7 @@ jobs:
           npm ci
           npm run build
 
-      # Upload seluruh project ke folder domain
+      # Upload file aplikasi ke folder domain (tanpa vendor & sampel besar agar FTP tidak timeout/ECONNRESET)
       - name: Deploy to cPanel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
@@ -53,6 +54,8 @@ jobs:
 
           local-dir: ./
           server-dir: patih-demo.aliapps.my.id/
+          timeout: 300000
+          security: loose
 
           exclude: |
             **/.git*
@@ -60,11 +63,23 @@ jobs:
             **/.github/**
             **/.vscode/**
             **/node_modules/**
+            vendor/**
             **/.env
             **/.env.*
             storage/**
             public/storage
             public/storage/**
             public/hot
+            public/sampel_pemeriksaan/**
+            public/Pedoman Pembuatan Publikasi 2023_BAB 4.pdf
+            public/B-2359 Lampiran 5_publikasi Oktober  2026.xlsx
+            resources/js/actions/**
+            resources/js/routes/**
+            resources/js/wayfinder/**
+            scripts/__pycache__/**
+            tests/**
+            PATIH_*.md
+            PATIH_*.csv
+            PRD-*.md
             .idea/**
             README.md

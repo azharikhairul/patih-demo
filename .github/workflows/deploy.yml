@@ -1,0 +1,70 @@
+
+name: Deploy Laravel to cPanel
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Ambil source code dari GitHub
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Setup PHP
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, bcmath, ctype, curl, fileinfo, intl, pdo_mysql, xml, zip, gd
+          tools: composer:v2
+          coverage: none
+
+      # Install dependency Laravel
+      - name: Install Composer dependencies
+        run: composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+
+      # Setup Node.js jika menggunakan package-lock.json
+      - name: Setup Node.js
+        if: ${{ hashFiles('package-lock.json') != '' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      # Build CSS dan JavaScript jika menggunakan Vite
+      - name: Build frontend
+        if: ${{ hashFiles('package-lock.json') != '' }}
+        run: |
+          npm ci
+          npm run build
+
+      # Upload seluruh project ke folder domain
+      - name: Deploy to cPanel via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+
+          local-dir: ./
+          server-dir: patih-demo.aliapps.my.id/
+
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/.vscode/**
+            **/node_modules/**
+            **/.env
+            **/.env.*
+            storage/**
+            public/storage
+            public/storage/**
+            public/hot
+            .idea/**
+            README.md
